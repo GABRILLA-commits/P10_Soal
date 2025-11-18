@@ -1,0 +1,25 @@
+<html>
+<head>
+    <title>Perhitungan Gaji Golongan</title>
+</head>
+<body>
+    <h1>Hitung Gaji Berdasarkan Golongan</h1>
+    <form method="post" action="gaji_proses_3.php">
+        <p>
+            Jumlah Jam Kerja Seminggu: 
+            <input type="number" name="jam_kerja" required> jam
+        </p>
+        <p>
+            Pilih Golongan: 
+            <select name="golongan" required>
+                <option value="">-- Pilih Golongan --</option>
+                <option value="A">Golongan A</option>
+                <option value="B">Golongan B</option>
+                <option value="C">Golongan C</option>
+                <option value="D">Golongan D</option>
+            </select>
+        </p>
+        <input type="submit" value="Hitung Gaji">
+    </form>
+</body>
+</html>
